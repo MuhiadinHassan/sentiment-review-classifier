@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.venv/
+dataset/clean_sentences.csv
