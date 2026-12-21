@@ -1,0 +1,313 @@
+{
+  "seed": 42,
+  "split": {
+    "train": 1787,
+    "validation": 596,
+    "test": 596
+  },
+  "exploration": {
+    "parsed_documents": 3000,
+    "missing_text": 0,
+    "invalid_lines": 0,
+    "duplicate_rows": 21,
+    "conflicting_text_groups_removed": 0,
+    "clean_documents": 2979,
+    "raw_class_counts": {
+      "0": 1500,
+      "1": 1500
+    },
+    "clean_class_counts": {
+      "0": 1491,
+      "1": 1488
+    },
+    "clean_domains": {
+      "amazon": 987,
+      "imdb": 996,
+      "yelp": 996
+    },
+    "word_length_min": 1,
+    "word_length_max": 71,
+    "word_length_mean": 11.83
+  },
+  "selection_rule": "highest validation macro F1",
+  "best_model": "TF-IDF + Logistic Regression + stop words",
+  "approaches": [
+    {
+      "name": "TF-IDF + Logistic Regression",
+      "validation": {
+        "accuracy": 0.802013422818792,
+        "macro_f1": 0.8020111933155412,
+        "per_class": {
+          "0": {
+            "precision": 0.8,
+            "recall": 0.8053691275167785,
+            "f1-score": 0.802675585284281,
+            "support": 298.0
+          },
+          "1": {
+            "precision": 0.8040540540540541,
+            "recall": 0.7986577181208053,
+            "f1-score": 0.8013468013468014,
+            "support": 298.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            240,
+            58
+          ],
+          [
+            60,
+            238
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.785234899328859,
+        "macro_f1": 0.7851961976843718,
+        "per_class": {
+          "0": {
+            "precision": 0.7931034482758621,
+            "recall": 0.7718120805369127,
+            "f1-score": 0.782312925170068,
+            "support": 298.0
+          },
+          "1": {
+            "precision": 0.7777777777777778,
+            "recall": 0.7986577181208053,
+            "f1-score": 0.7880794701986755,
+            "support": 298.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            230,
+            68
+          ],
+          [
+            60,
+            238
+          ]
+        ]
+      }
+    },
+    {
+      "name": "TF-IDF + Multinomial Naive Bayes",
+      "validation": {
+        "accuracy": 0.8137583892617449,
+        "macro_f1": 0.8137326947604929,
+        "per_class": {
+          "0": {
+            "precision": 0.8065573770491803,
+            "recall": 0.825503355704698,
+            "f1-score": 0.8159203980099502,
+            "support": 298.0
+          },
+          "1": {
+            "precision": 0.8213058419243986,
+            "recall": 0.802013422818792,
+            "f1-score": 0.8115449915110357,
+            "support": 298.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            246,
+            52
+          ],
+          [
+            59,
+            239
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.7986577181208053,
+        "macro_f1": 0.7986486486486486,
+        "per_class": {
+          "0": {
+            "precision": 0.7947019867549668,
+            "recall": 0.8053691275167785,
+            "f1-score": 0.8,
+            "support": 298.0
+          },
+          "1": {
+            "precision": 0.8027210884353742,
+            "recall": 0.7919463087248322,
+            "f1-score": 0.7972972972972973,
+            "support": 298.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            240,
+            58
+          ],
+          [
+            62,
+            236
+          ]
+        ]
+      }
+    },
+    {
+      "name": "TF-IDF + Linear SVM",
+      "validation": {
+        "accuracy": 0.7936241610738255,
+        "macro_f1": 0.7935770904022414,
+        "per_class": {
+          "0": {
+            "precision": 0.8027681660899654,
+            "recall": 0.7785234899328859,
+            "f1-score": 0.7904599659284497,
+            "support": 298.0
+          },
+          "1": {
+            "precision": 0.7850162866449512,
+            "recall": 0.8087248322147651,
+            "f1-score": 0.7966942148760331,
+            "support": 298.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            232,
+            66
+          ],
+          [
+            57,
+            241
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.8053691275167785,
+        "macro_f1": 0.8053494003040711,
+        "per_class": {
+          "0": {
+            "precision": 0.7993421052631579,
+            "recall": 0.8154362416107382,
+            "f1-score": 0.8073089700996677,
+            "support": 298.0
+          },
+          "1": {
+            "precision": 0.8116438356164384,
+            "recall": 0.7953020134228188,
+            "f1-score": 0.8033898305084746,
+            "support": 298.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            243,
+            55
+          ],
+          [
+            61,
+            237
+          ]
+        ]
+      }
+    },
+    {
+      "name": "TF-IDF + Logistic Regression + stop words",
+      "validation": {
+        "accuracy": 0.8204697986577181,
+        "macro_f1": 0.8204692932449362,
+        "per_class": {
+          "0": {
+            "precision": 0.8193979933110368,
+            "recall": 0.8221476510067114,
+            "f1-score": 0.8207705192629816,
+            "support": 298.0
+          },
+          "1": {
+            "precision": 0.8215488215488216,
+            "recall": 0.8187919463087249,
+            "f1-score": 0.8201680672268907,
+            "support": 298.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            245,
+            53
+          ],
+          [
+            54,
+            244
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.8154362416107382,
+        "macro_f1": 0.8153613914924297,
+        "per_class": {
+          "0": {
+            "precision": 0.8032258064516129,
+            "recall": 0.8355704697986577,
+            "f1-score": 0.819078947368421,
+            "support": 298.0
+          },
+          "1": {
+            "precision": 0.8286713286713286,
+            "recall": 0.7953020134228188,
+            "f1-score": 0.8116438356164384,
+            "support": 298.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            249,
+            49
+          ],
+          [
+            61,
+            237
+          ]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "text": "This movie is also revealing.",
+      "actual": 1,
+      "predicted": 0
+    },
+    {
+      "text": "It's the one movie that never ceases to interest me, simply because it keeps me alert, as I try to attempt to decipher it's meanings.",
+      "actual": 1,
+      "predicted": 0
+    },
+    {
+      "text": "They do not last forever, but is not overly expensive to replace.Easy to operate and the sound is much better than others I have tried.",
+      "actual": 1,
+      "predicted": 0
+    },
+    {
+      "text": "I give it 2 thumbs down",
+      "actual": 0,
+      "predicted": 1
+    },
+    {
+      "text": "The film lacks any real scares or tension & some of the medical terminology used throughout is a bit iffy to say the least & I say that as an insulin dependant diabetic myself.",
+      "actual": 0,
+      "predicted": 1
+    }
+  ],
+  "new_text_predictions": [
+    {
+      "text": "The headphones sound clear and the battery lasts all day.",
+      "prediction": 1
+    },
+    {
+      "text": "The package arrived broken and the seller never replied.",
+      "prediction": 0
+    },
+    {
+      "text": "The film was slow at first but the ending made me smile.",
+      "prediction": 0
+    }
+  ]
+}
